@@ -196,10 +196,25 @@ scp /cbica/projects/pncHeterogeneity/kaczkurkinInternalHeterogen/results/DepAnxT
 [`InteractionWithSex_rest.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithSex_rest.R)  
 [`InteractionWithSex_dti.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithSex_dti.R)  
 
-2. Test for group by sex interactions:  
-[`InteractionWithSex_ctVol.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithSex_ctVol.R)  
-[`InteractionWithSex_rest.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithSex_rest.R)  
-[`InteractionWithSex_dti.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithSex_dti.R)  
+3. Test for group by age interactions:  
+[`InteractionWithAge_ctVol.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithAge_ctVol.R)  
+[`InteractionWithAge_rest.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithAge_rest.R)  
+[`InteractionWithAge_dti.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithAge_dti.R)  
+
+4. Add race as an additional covariate:  
+[`GroupAnalyses_ctVol_race.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/GroupAnalyses_ctVol_race.R)  
+[`GroupAnalyses_rest_race.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/GroupAnalyses_rest_race.R)  
+[`GroupAnalyses_dti_race.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/GroupAnalyses_dti_race.R)  
+
+## Supplemental analyses  
+1. Group differences in each diagnostic category:  
+[`GroupAnalyses_dx.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/GroupAnalyses_dx.R)  
+
+2. Gestational age at birth
+Merge subsample with gestational age data:  
+[`MergeGA.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/MergeGA.R) 
+Group differences in gestational age:  
+[`GroupAnalyses_ga.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/GroupAnalyses_ga.R)  
 
 ## Permutation and split half reliability  
 1. We tested our solution against a null distribution created from pseudo patients (half the controls assigned to be patients) vs the rest of the controls. A true patient vs control sample with equal sample size to the pseudo patient sample was also created. The samples were permuted 75 times in HYDRA. The cluster stability (measure by ARI) was then compared between the real patient subtypes and the pseudo patient subtypes. To do this, use the scripts:  
@@ -222,4 +237,7 @@ scp /cbica/projects/pncHeterogeneity/kaczkurkinInternalHeterogen/results/DepAnxT
 [`Scatterplots_rest.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Scatterplots_rest.R)  
 [`Scatterplots_dti.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Scatterplots_dti.R)  
 
-4. To visualize the significant regions, see [Visualize JLF or JHU regions with FSL View](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/wiki/Visualize-JLF-or-JHU-regions-with-FSL-View)  
+4. Correlations between modalities and cognition:  
+[`Correlations.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Correlations.R)  
+
+5. To visualize the significant regions, see [Visualize JLF or JHU regions with FSL View](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/wiki/Visualize-JLF-or-JHU-regions-with-FSL-View)  
