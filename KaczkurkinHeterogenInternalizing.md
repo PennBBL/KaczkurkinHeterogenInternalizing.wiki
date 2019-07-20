@@ -196,6 +196,11 @@ scp /cbica/projects/pncHeterogeneity/kaczkurkinInternalHeterogen/results/DepAnxT
 [`InteractionWithSex_rest.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithSex_rest.R)  
 [`InteractionWithSex_dti.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithSex_dti.R)  
 
+2. Test for group by sex interactions:  
+[`InteractionWithSex_ctVol.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithSex_ctVol.R)  
+[`InteractionWithSex_rest.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithSex_rest.R)  
+[`InteractionWithSex_dti.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/InteractionWithSex_dti.R)  
+
 ## Permutation and split half reliability  
 1. We tested our solution against a null distribution created from pseudo patients (half the controls assigned to be patients) vs the rest of the controls. A true patient vs control sample with equal sample size to the pseudo patient sample was also created. The samples were permuted 75 times in HYDRA. The cluster stability (measure by ARI) was then compared between the real patient subtypes and the pseudo patient subtypes. To do this, use the scripts:  
 [`hydra2018.m`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/hydra2018.m)  
