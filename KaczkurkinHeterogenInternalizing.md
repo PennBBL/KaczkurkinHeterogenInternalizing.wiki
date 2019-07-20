@@ -210,7 +210,7 @@ scp /cbica/projects/pncHeterogeneity/kaczkurkinInternalHeterogen/results/DepAnxT
 1. Group differences in each diagnostic category:  
 [`GroupAnalyses_dx.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/GroupAnalyses_dx.R)  
 
-2. Gestational age at birth
+2. Gestational age at birth  
 Merge subsample with gestational age data:  
 [`MergeGA.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/MergeGA.R)  
 Group differences in gestational age:  
