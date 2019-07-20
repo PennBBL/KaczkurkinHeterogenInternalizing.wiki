@@ -212,7 +212,7 @@ scp /cbica/projects/pncHeterogeneity/kaczkurkinInternalHeterogen/results/DepAnxT
 
 2. Gestational age at birth
 Merge subsample with gestational age data:  
-[`MergeGA.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/MergeGA.R) 
+[`MergeGA.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/MergeGA.R)  
 Group differences in gestational age:  
 [`GroupAnalyses_ga.R`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/GroupAnalyses_ga.R)  
 
