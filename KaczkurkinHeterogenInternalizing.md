@@ -1,6 +1,6 @@
-Author: Antonia Kaczkurkin    |    Date: 07/20/2019     |     Replicator: Erica Baller  
+Author: Antonia Kaczkurkin    |    Date: 07/21/2019     |     Replicator: Erica Baller  
 
-For the R version and package dependencies used, see the R-markdown script [`Rdependencies.Rmd`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Rdependencies.Rmd).
+For the R version and package dependencies used, the R-markdown scripts [`Rdependencies.Rmd`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Rdependencies.Rmd) and [`Dependencies_mgcViz.Rmd`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Dependencies_mgcViz.Rmd) compile the output into the html files [`Rdependencies.html`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Rdependencies.html) and [`Dependencies_mgcViz.html`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Dependencies_mgcViz.html).
 
 All scripts can be found on github and on the BBL server here: `/data/jux/BBL/projects/pncHeterogeneity/scripts/KaczkurkinHeterogenInternalizing`
 
