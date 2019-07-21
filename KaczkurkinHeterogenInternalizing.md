@@ -1,6 +1,6 @@
 Author: Antonia Kaczkurkin    |    Date: 07/21/2019     |     Replicator: Erica Baller  
 
-For the R version and package dependencies used, the R-markdown scripts [`Rdependencies.Rmd`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Rdependencies.Rmd) and [`Dependencies_mgcViz.Rmd`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Dependencies_mgcViz.Rmd) compile the output into the html files [`Rdependencies.html`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Rdependencies.html) and [`Dependencies_mgcViz.html`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Dependencies_mgcViz.html).
+For the R version and package dependencies used, the R-markdown scripts [`Rdependencies.Rmd`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Rdependencies.Rmd) and [`Dependencies_mgcViz.Rmd`](https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/blob/master/Dependencies_mgcViz.Rmd) compile the output into the html files which can be viewed with the following links: [`Rdependencies.html`](http://htmlpreview.github.com/?https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/master/Rdependencies.html) and [`Dependencies_mgcViz.html`](http://htmlpreview.github.com/?https://github.com/PennBBL/KaczkurkinHeterogenInternalizing/master/Dependencies_mgcViz.html).
 
 All scripts can be found on github and on the BBL server here: `/data/jux/BBL/projects/pncHeterogeneity/scripts/KaczkurkinHeterogenInternalizing`
 
